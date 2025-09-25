@@ -974,7 +974,7 @@ async def get_security_events():
 async def setup_webhook():
     """Setup Telegram webhook"""
     try:
-        backend_url = os.environ.get('REACT_APP_BACKEND_URL', 'https://pterosec.preview.emergentagent.com')
+        backend_url = os.environ.get('REACT_APP_BACKEND_URL', 'https://secpteroda-b.vercel.app')
         webhook_url = f"{backend_url}/api/telegram/webhook"
         
         async with aiohttp.ClientSession() as session:
